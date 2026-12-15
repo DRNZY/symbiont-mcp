@@ -1,10 +1,9 @@
 # Symbiont-mcp
 
-<p>
 ![TypeScript](https://img.shields.io/badge/-TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000)
 ![Node.js](https://img.shields.io/badge/-Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=000000)
 ![Vitest](https://img.shields.io/badge/-Vitest-111827?style=for-the-badge&logo=vitest&logoColor=white&labelColor=000000)
-</p>
+
 
 
 AST-aware code navigation, refactoring engine, and architectural rule checker for the Model Context Protocol (MCP).
